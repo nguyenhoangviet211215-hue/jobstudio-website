@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JOB Studio | Thu Âm Chuyên Nghiệp</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0d1117;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.8);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#00e5ff;
+}
+
+nav a{
+margin-left:25px;
+color:white;
+text-decoration:none;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00e5ff;
+}
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+background:
+linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url('https://images.unsplash.com/photo-1516280440614-37939bbacd81');
+background-size:cover;
+background-position:center;
+}
+
+.hero-content h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:20px;
+margin-bottom:30px;
+color:#ccc;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#00e5ff;
+color:black;
+font-weight:600;
+text-decoration:none;
+border-radius:50px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+section{
+padding:100px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+color:#00e5ff;
+}
+
+.about{
+text-align:center;
+max-width:900px;
+margin:auto;
+line-height:1.8;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#161b22;
+padding:30px;
+border-radius:20px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#00e5ff;
+}
+
+.pricing{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.price-box{
+background:#161b22;
+padding:35px;
+border-radius:20px;
+text-align:center;
+}
+
+.price-box h3{
+color:#00e5ff;
+margin-bottom:15px;
+}
+
+.price{
+font-size:36px;
+font-weight:bold;
+margin-bottom:20px;
+}
+
+.price-box ul{
+list-style:none;
+line-height:2;
+margin-bottom:25px;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin:15px 0;
+}
+
+.contact a{
+color:#00e5ff;
+text-decoration:none;
+}
+
+.map{
+margin-top:40px;
+border-radius:20px;
+overflow:hidden;
+}
+
+footer{
+padding:30px;
+text-align:center;
+background:#000;
+margin-top:50px;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:40px;
+}
+
+.section-title{
+font-size:32px;
+}
+
+nav{
+display:none;
+}
+
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">JOB Studio</div>
+
+<nav>
+<a href="#about">Giới Thiệu</a>
+<a href="#services">Dịch Vụ</a>
+<a href="#pricing">Bảng Giá</a>
+<a href="#contact">Liên Hệ</a>
+</nav>
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Thu Âm Chuyên Nghiệp</h1>
+
+<p>
+Biến ý tưởng thành bản nhạc chất lượng cao cùng JOB Studio
+</p>
+
+<a href="https://zalo.me/0902596500" class="btn">
+Đặt Lịch Ngay
+</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">Về Chúng Tôi</h2>
+
+<div class="about">
+
+<p>
+JOB Studio là phòng thu chuyên cung cấp dịch vụ thu âm, mixing & mastering,
+sản xuất bản phối, quay video cover và các giải pháp âm nhạc chuyên nghiệp.
+Chúng tôi mang đến chất lượng âm thanh hiện đại, phù hợp cho ca sĩ,
+creator, streamer và các nghệ sĩ trẻ.
+</p>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<h2 class="section-title">Dịch Vụ</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>🎤 Thu Âm</h3>
+<p>Thu âm vocal chuyên nghiệp với thiết bị chất lượng cao.</p>
+</div>
+
+<div class="card">
+<h3>🎚 Mixing & Mastering</h3>
+<p>Tối ưu chất lượng âm thanh phát hành trên mọi nền tảng.</p>
+</div>
+
+<div class="card">
+<h3>🎼 Hòa Âm Phối Khí</h3>
+<p>Sản xuất beat độc quyền theo phong cách mong muốn.</p>
+</div>
+
+<div class="card">
+<h3>🎬 Video Cover</h3>
+<p>Quay dựng video cover chuyên nghiệp cho TikTok, YouTube.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="pricing">
+
+<h2 class="section-title">Bảng Giá</h2>
+
+<div class="pricing">
+
+<div class="price-box">
+<h3>Thu Âm</h3>
+<div class="price">800K</div>
+
+<ul>
+<li>Không giới hạn thời gian</li>
+<li>Hỗ trợ chỉnh sửa</li>
+<li>Xuất file chất lượng cao</li>
+</ul>
+
+<a href="https://zalo.me/0902596500" class="btn">
+Đặt Lịch
+</a>
+
+</div>
+
+<div class="price-box">
+<h3>Mixing & Mastering</h3>
+
+<div class="price">2.000K+</div>
+
+<ul>
+<li>Mix chuyên nghiệp</li>
+<li>Master chuẩn streaming</li>
+<li>Chỉnh sửa theo yêu cầu</li>
+</ul>
+
+<a href="https://zalo.me/0902596500" class="btn">
+Đặt Lịch
+</a>
+
+</div>
+
+<div class="price-box">
+
+<h3>Hòa Âm Phối Khí</h3>
+<h3>Remake</h3>
+
+<div class="price">2.000K</div>
+
+<ul>
+<li>Beat độc quyền</li>
+<li>Tư vấn phong cách</li>
+<li>Bàn giao project</li>
+</ul>
+
+<a href="https://zalo.me/0902596500" class="btn">
+Đặt Lịch
+</a>
+
+</div>
+
+<div class="price-box">
+
+<h3>Hòa Âm Phối Khí</h3>
+<h3>Sản Phẩm Mới</h3>
+
+<div class="price">4.000K+
+</div>
+
+<ul>
+<li>Beat độc quyền</li>
+<li>Tư vấn phong cách</li>
+<li>Bàn giao project</li>
+</ul>
+
+<a href="https://zalo.me/0902596500" class="btn">
+Đặt Lịch
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Liên Hệ</h2>
+
+<div class="contact">
+
+<p>📞 Hotline & Zalo: 0902596500</p>
+
+<p>
+Facebook:
+<a href="https://facebook.com/JangNguyen26">
+Nguyễn Trường Giang
+</a>
+</p>
+
+<p>
+Fanpage:
+<a href="https://facebook.com/jobentertaiment">
+JOB Studio
+</a>
+</p>
+
+<a href="https://zalo.me/0902596500"
+class="floating-zalo"
+target="_blank">
+
+<img
+src="https://upload.wikimedia.org/wikipedia/commons/9/91/Icon_of_Zalo.svg"
+alt="Zalo">
+
+</a>
+
+<div class="map">
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.1607584750564!2d106.70938857587994!3d10.798996789351119!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752953b3c03b29%3A0x980d3aa1228ca151!2sThu%20%C3%82m%20JOB%20Studio!5e0!3m2!1svi!2s!4v1782017963961!5m2!1svi!2s" width="800" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 JOB Studio | All Rights Reserved
+</footer>
+
+</body>
+</html>
